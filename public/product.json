@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "name": "Ana Grey Dining Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/p03-1.jpg?v=1737440951&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p03-2.jpg?v=1737440951&width=900",
+    "description": "The Ana Grey Dining Chair combines modern elegance with lasting comfort. Upholstered in refined grey fabric with a supportive backrest and sturdy frame, it enhances any contemporary dining space."
+  },
+  {
+    "id": 2,
+    "name": "Axis 2-Piece Sectional Sofa",
+    "price": "$339.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p04_1_30af4d22-e499-4eb3-ac70-2dfade938835.jpg?v=1737441047&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p04_2_8036891a-9342-485d-a8ca-0f90e16b58fc.jpg?v=1737441047&width=1080",
+    "description": "Designed for spacious comfort, this sectional sofa features plush cushions and a sleek modern silhouette, perfect for entertaining and everyday relaxation."
+  },
+  {
+    "id": 3,
+    "name": "Axis 2-Seat Sofa",
+    "price": "$239.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p06_1_1668e554-53e3-49b9-bdd9-2c9ab1191165.jpg?v=1737441069&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p06_2_ee1a120a-33ed-4f71-8c8e-a462a4cead54.jpg?v=1737441069&width=1080",
+    "description": "A compact yet stylish seating solution, the Axis 2-Seat Sofa delivers supportive cushioning and clean lines ideal for modern apartments."
+  },
+  {
+    "id": 4,
+    "name": "Curved Back Dining Chair",
+    "price": "$129.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/p04-1_599dc327-8401-4bde-b822-2e5031856395.jpg?v=1737440982&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p04-2_dd905c99-d4e4-4197-abe1-515140a326ed.jpg?v=1737440982&width=1080",
+    "description": "With its ergonomic curved backrest and timeless design, this dining chair offers both style and comfort for any dining environment."
+  },
+  {
+    "id": 5,
+    "name": "Dot Kids Light Brown Play Stool",
+    "price": "$149.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p06_1_889dabc0-91e5-4486-abb9-08ab322598fe.jpg?v=1737441178&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p06_2_8e4125e8-dcad-4e09-ba5a-1ba37d69e749.jpg?v=1737441178&width=1080",
+    "description": "Built for safety and durability, this kids' play stool features a soft light-brown finish and sturdy structure, making it ideal for playrooms."
+  },
+  {
+    "id": 6,
+    "name": "Ever Slipcovered Striped Nursery Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p03_1_1bd99648-3d60-44b9-b1d2-7d0b1455ca77.jpg?v=1737441123&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_7bd0acd7-e4b9-4328-b2d9-d9ec5fc2a9da.jpg?v=1737441123&width=1080",
+    "description": "Soft slipcovered upholstery and subtle stripes make this nursery chair a cozy and elegant addition to any baby’s room."
+  },
+  {
+    "id": 7,
+    "name": "Fawn Animal Kids Play Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p05_1_35e32fe1-0235-417e-a84a-2bd0d1d9f403.jpg?v=1737441145&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_e6fc8610-5a98-4e44-a320-46a1a97b31db.jpg?v=1737441145&width=1080",
+    "description": "A playful and comfortable chair designed especially for children, featuring soft materials and charming animal-inspired details."
+  },
+  {
+    "id": 8,
+    "name": "Gather Sofa",
+    "price": "$139.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p02_1_2f9eec6a-c238-4b68-95bc-a85ec311090f.jpg?v=1737441025&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p02_2_3ae159a9-8383-4f61-a64e-0f59d832d754.jpg?v=1737441025&width=1080",
+    "description": "Minimalist yet inviting, the Gather Sofa offers plush seating and a refined silhouette suited for modern living rooms."
+  },
+  {
+    "id": 9,
+    "name": "Janod Alphabet Wooden Baby Puzzle",
+    "price": "$29.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/kids_toys_04_1_87ac44df-aaa1-455a-b7f1-3dc90bc6106f.jpg?v=1737441222&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/kids_toys_04_2_1c63bd1b-514c-4e36-b45a-2b24fe63ac9c.jpg?v=1737441222&width=1080",
+    "description": "An educational wooden puzzle crafted to enhance early learning, motor skills, and alphabet recognition in young children."
+  },
+  {
+    "id": 10,
+    "name": "Janod Rainbow Turtle Wooden Baby Pull Toy",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/kids_toys_03_1_c6c6d0ba-7c77-4b6e-9e60-84e1b96b0bde.jpg?v=1737441212&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_06a58400-c6ef-452d-b269-dc6b113be711.jpg?v=1737441212&width=1080",
+    "description": "This vibrant wooden pull toy encourages active play while promoting coordination and imaginative exploration."
+  },
+  {
+    "id": 11,
+    "name": "Lounge Deep Chaise Lounge",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p07_1_e166b033-801f-4b45-a754-54662cc1ba72.jpg?v=1737441100&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_7158c7e8-2672-4472-97d0-733965b0786a.jpg?v=1737441100&width=1080",
+    "description": "Experience superior relaxation with this deep chaise lounge, offering generous cushioning and modern elegance."
+  },
+  {
+    "id": 12,
+    "name": "Medoc Swivel Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p05_1_ef0d3c37-36cb-4523-9977-5cb1eb31a4f3.jpg?v=1737441058&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_b1c5a642-418c-4a5e-b32b-ba96b5c2fd37.jpg?v=1737441058&width=1080",
+    "description": "A contemporary swivel chair featuring smooth rotation, plush comfort, and sophisticated styling."
+  },
+
+  {
+    "id": 13,
+    "name": "Muirfield Sculptural Metal Accent Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p01_1.jpg?v=1737441014&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_eb15da90-624c-4657-a495-04759b22e36e.jpg?v=1737441014&width=1080",
+    "description": "A bold sculptural accent chair crafted with a sleek metal frame, delivering modern artistry and comfort."
+  },
+  {
+    "id": 14,
+    "name": "Natural Wood Dining Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1.jpg?v=1737440963&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p01_2.jpg?v=1737440963&width=1080",
+    "description": "Made from quality natural wood, this dining chair offers durability and timeless charm for classic interiors."
+  },
+  {
+    "id": 15,
+    "name": "Pali Black Hardwood Dining Chair",
+    "price": "$139.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/p07-1.jpg?v=1737440991&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p07-2.jpg?v=1737440991&width=1080",
+    "description": "Crafted from solid hardwood with a sleek black finish, this chair blends durability with contemporary sophistication."
+  },
+  {
+    "id": 16,
+    "name": "Paolo Black Wood Dining Chair",
+    "price": "$139.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/p02-1_b27d7de3-3919-4d8b-aa2b-977cda478672.jpg?v=1737440973&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p02-2_5d7c1dae-fa5f-4b0e-b629-c1fb34d30584.jpg?v=1737440974&width=1080",
+    "description": "A refined black wood dining chair offering sturdy craftsmanship and minimalist elegance."
+  },
+  {
+    "id": 17,
+    "name": "Paolo Natural Wood Dining Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/p08-1_c03f0c67-15fc-467c-b98c-f74e64c6461d.jpg?v=1737441002&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p08-2_39224c7a-f95a-41e9-bb8f-dbdad12f9fe4.jpg?v=1737441002&width=1080",
+    "description": "Featuring a warm natural wood tone, this dining chair adds organic beauty and reliable durability."
+  },
+  {
+    "id": 18,
+    "name": "Polly Sand Brown Accent Chair",
+    "price": "$439.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p08_1_92b178f0-99cc-49dd-a78c-3a1c0f3e7667.jpg?v=1737441078&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p08_2_c5d24e56-a4d0-4db4-82e2-62dfd6409110.jpg?v=1737441078&width=1080",
+    "description": "An elegant sand-brown accent chair offering plush seating and sophisticated design."
+  },
+  {
+    "id": 19,
+    "name": "Seesaw Cream Boucle Power Recliner Chair",
+    "price": "$249.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p04_1_cde61f28-ea26-4f22-bb73-e37c97f7b8ff.jpg?v=1737441134&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p04_2_73d4d5da-891d-4d55-8a16-ec484a777917.jpg?v=1737441134&width=1080",
+    "description": "Luxuriously upholstered in cream boucle fabric, this power recliner offers exceptional comfort and effortless reclining."
+  },
+  {
+    "id": 20,
+    "name": "Sherpa Light Brown Bear Kids Play Chair",
+    "price": "$99.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p08_1_b5d046dc-663a-4ffb-ab01-e862b926a486.jpg?v=1737441168&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p08_2_c73e9381-d75e-4c6c-a255-78fa3b5f2f2f.jpg?v=1737441168&width=1080",
+    "description": "A soft sherpa-finished kids chair designed in a charming bear style, offering comfort and playful appeal."
+  },
+  {
+    "id": 21,
+    "name": "Snoozer Cream Boucle Nursery Swivel",
+    "price": "$149.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p02_1.jpg?v=1737441088&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p02_2.jpg?v=1737441088&width=1080",
+    "description": "A cozy nursery swivel chair upholstered in soft cream boucle fabric, offering gentle motion and modern style."
+  },
+  {
+    "id": 22,
+    "name": "Snow Boucle Nursery Rocking Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p01_1.jpg?v=1737441112&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_92a7d24b-a8a4-4c1a-a3d7-a19bdea8c295.jpg?v=1737441112&width=1080",
+    "description": "Designed for soothing comfort, this nursery rocking chair features plush boucle upholstery and a smooth rocking base."
+  },
+  {
+    "id": 23,
+    "name": "Wells Renew Vegan Leather Chair",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m2_p03_1_9408e402-55b8-4bb0-8cf7-f73aad85b995.jpg?v=1737441036&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_171ad81c-c38d-4a1b-9df9-676c1e8a8234.jpg?v=1737441036&width=1080",
+    "description": "A sustainable and stylish seating option crafted from premium vegan leather with a sleek contemporary finish."
+  },
+  {
+    "id": 24,
+    "name": "Willy Round Kids Play Table by Leanne Ford",
+    "price": "$299.99",
+    "image": "https://miniture-demo.myshopify.com/cdn/shop/files/m6_p07_1_e0437985-18c3-4d4d-9d02-c5fb2785bd8c.jpg?v=1737441157&width=1080",
+    "image2": "https://miniture-demo.myshopify.com/cdn/shop/files/p01-1_c8b290fd-9acc-4eee-96a3-01ebb2c42264.jpg?v=1737441157&width=1080",
+    "description": "A beautifully designed round kids play table combining durability, safety, and modern aesthetics for creative activities."
+  }
+]
